@@ -1,0 +1,18 @@
+global:
+  scrape_interval: {{ prometheus_scrape_interval }}
+  evaluation_interval: {{ prometheus_scrape_interval }}
+
+rule_files:
+  - /etc/prometheus/alert_rules.yml
+
+scrape_configs:
+  - job_name: node_exporter
+    static_configs:
+      - targets:
+          - {{ prometheus_node_exporter_target }}
+
+  - job_name: shopcalc
+    metrics_path: {{ prometheus_app_metrics_path }}
+    static_configs:
+      - targets:
+          - {{ prometheus_app_target }}

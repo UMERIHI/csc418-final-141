@@ -1,0 +1,7 @@
+prometheus_scrape_interval: 10s
+prometheus_node_exporter_target: "localhost:9100"
+prometheus_app_target: "localhost:8141"
+prometheus_app_metrics_path: /metrics
+highcpu_threshold: 65
+node_exporter_version: "1.8.2"
+prometheus_version: "2.55.1"
