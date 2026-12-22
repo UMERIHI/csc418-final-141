@@ -10,6 +10,7 @@ pipeline {
         CONTAINER_NAME = 'shopcalc-141'
         HOST_PORT = '8141'
         REG_NO = 'FA23-BSE-141'
+        JAVA_HOME = '/usr/lib/jvm/java-17-amazon-corretto.x86_64'
     }
 
     stages {
